@@ -1,0 +1,5 @@
+Spring Boot is an opinionated framework built on top of the Spring Framework. It simplifies the creation of stand-alone, production-grade applications by providing auto-configuration and embedded servers such as Tomcat. Developers can start a project quickly using Spring Initializr.
+
+Retrieval-Augmented Generation, or RAG, combines information retrieval with text generation. Instead of relying only on what a language model memorised during training, a RAG system first searches a knowledge base for relevant passages. The retrieved passages are then supplied to the model as context so that the answer is grounded in real documents and can cite its sources.
+
+A typical RAG pipeline has two phases. During ingestion, documents are split into chunks, each chunk is converted into an embedding vector, and the vectors are stored in a vector database. During querying, the question is embedded, the most similar chunks are retrieved using cosine similarity, and the chunks are placed in the prompt for the language model.
